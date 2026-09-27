@@ -1,0 +1,10 @@
+**General**
+- [ Coverpage](https://github.com/MobileByteLabs/kmp-supabase-auth/wiki/_coverpage)
+- [ Navbar](https://github.com/MobileByteLabs/kmp-supabase-auth/wiki/_navbar)
+- [ Sidebar](https://github.com/MobileByteLabs/kmp-supabase-auth/wiki/_sidebar)
+- [Api Reference](https://github.com/MobileByteLabs/kmp-supabase-auth/wiki/api-reference)
+- [Architecture](https://github.com/MobileByteLabs/kmp-supabase-auth/wiki/architecture)
+- [Getting Started](https://github.com/MobileByteLabs/kmp-supabase-auth/wiki/getting-started)
+- [Home](https://github.com/MobileByteLabs/kmp-supabase-auth/wiki/home)
+- [Setup Apple](https://github.com/MobileByteLabs/kmp-supabase-auth/wiki/SETUP_APPLE)
+- [Setup Google](https://github.com/MobileByteLabs/kmp-supabase-auth/wiki/SETUP_GOOGLE)
